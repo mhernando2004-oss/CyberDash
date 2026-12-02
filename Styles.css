@@ -450,15 +450,54 @@ kbd {
 .credits span { font-family: var(--mono); font-size: 12px; letter-spacing: 0.2em; color: var(--faint); }
  
 /* ===== Pie ===== */
-footer {
-  padding: 40px 20px 90px;
-  text-align: center;
+.pie {
+  margin-top: 40px;
+  padding: 70px 24px 90px;
+  border-top: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(6, 6, 7, 0.4), rgba(6, 6, 7, 0.95));
+}
+.pie-grid {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;   /* marca más ancha + 3 columnas */
+  gap: 40px;
+}
+.pie-marca p { max-width: 320px; margin: 18px 0 22px; color: var(--dim); font-size: 15px; }
+.pie-marca .btn { padding: 11px 22px; font-size: 11px; }
+.pie-col { display: flex; flex-direction: column; gap: 10px; }
+.pie-col h4 {
+  margin: 0 0 6px;
   font-family: var(--mono);
   font-size: 11px;
-  letter-spacing: 0.24em;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.pie-col a, .pie-col span { font-size: 14px; color: var(--dim); text-decoration: none; }
+.pie-col a:hover { color: var(--text); }
+
+/* Línea de abajo del todo */
+.pie-final {
+  max-width: 1040px;
+  margin: 50px auto 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--faint);
 }
+.pie-final a { color: var(--faint); text-decoration: none; }
+.pie-final a:hover { color: var(--text); }
+.pie-estado { display: flex; align-items: center; gap: 8px; }
+.pie-estado i { width: 7px; height: 7px; border-radius: 50%; background: #39ff88; box-shadow: 0 0 8px #39ff88; }
  
 /* ===== Aparición al hacer scroll ===== */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
@@ -490,6 +529,8 @@ footer {
   .nav nav a { padding: 14px 16px; border-radius: 12px; }
   .nav nav a:hover { background: rgba(255, 255, 255, 0.05); }
   section { padding: 100px 0; }
+  .pie-grid { grid-template-columns: 1fr 1fr; }   /* en móvil: 2 columnas */
+  .pie-marca { grid-column: 1 / -1; }
 }
  
 @media (max-width: 480px) {
