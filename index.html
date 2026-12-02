@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- ======================================================================
-     CYBER DASH 3D · Prototipo ALPHA 0.1
+     CYBER DASH 3D · Versión 1.0
      Archivos: index.html (estructura) + styles.css (estilo) + script.js
      + juego.html / juego.js (demo jugable)
      (fondo 3D animado, menú móvil e indicador lateral de secciones)
@@ -8,7 +8,7 @@
      ÍNDICE
        0. Fondo 3D (canvas) + niebla
        1. Cabecera flotante (barra tipo píldora)
-       2. Indicador lateral de secciones + aviso alpha
+       2. Indicador lateral de secciones + aviso de versión
        3. Inicio (hero)
        4. Introducción
        5. Retos + Personajes
@@ -22,8 +22,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cyber Dash 3D · Alpha</title>
-  <meta name="description" content="Cyber Dash 3D, endless runner de Mario Hermando, Poran Hazi y David Puntas. Prototipo alpha.">
+  <title>Cyber Dash 3D · v1.0</title>
+  <meta name="description" content="Cyber Dash 3D, endless runner de Mario Hermando, Poran Hazi y David Puntas. Versión 1.0.">
  
   <!-- Tipografías: Inter Tight (titulares finos) + IBM Plex Mono (etiquetas) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,7 +53,7 @@
       </svg>
       <span class="brand-text">
         <strong>CYBER DASH</strong>
-        <small>3D · Alpha 0.1</small>
+        <small>3D · Versión 1.0</small>
       </span>
     </a>
  
@@ -74,7 +74,7 @@
     <a class="login" href="#">Iniciar sesión</a>
   </header>
  
-  <!-- ===================== 2. INDICADOR LATERAL + AVISO ALPHA ===================== -->
+  <!-- ===================== 2. INDICADOR LATERAL + AVISO DE VERSIÓN ===================== -->
   <!-- Se marca el punto de la sección que se está viendo -->
   <nav class="rail" aria-label="Secciones">
     <a href="#introduccion" data-sec="introduccion"><span>Intro</span><i></i></a>
@@ -85,15 +85,15 @@
     <a href="#creditos" data-sec="creditos"><span>Equipo</span><i></i></a>
   </nav>
  
-  <!-- Aviso de que la web está en construcción (píldora abajo a la derecha) -->
-  <div class="alpha-banner"><i></i>Alpha 0.1 · Web en desarrollo</div>
+  <!-- Aviso de la versión (píldora abajo a la derecha, con punto verde) -->
+  <div class="alpha-banner"><i></i>Versión 1.0 · Web estable</div>
  
   <!-- ===================== CONTENIDO PRINCIPAL ===================== -->
   <main>
  
     <!-- ===================== 3. INICIO (HERO) ===================== -->
     <section class="hero" id="inicio">
-      <p class="tag">Cyber Dash 3D —  Proyecto en desarrollo</p>
+      <p class="tag">Cyber Dash 3D — Versión 1.0</p>
       <h1>Cyber Dash</h1>
       <p class="sub">Serás el que sobreviva a todos los niveles sin pausa y sin una meta a la que llegar.</p>
  
@@ -150,18 +150,18 @@
  
         <!-- Tarjeta 3: recompensas -->
         <article class="card">
-          <svg class="art card-art" viewBox="0 0 100 100" role="img" aria-label="Energy Gems: gemas cian, azul y rosa">
-            <path d="M22 28 34 42 22 66 10 42z" fill="#00e5ff"/>
-            <path d="M22 28 34 42H10z" fill="#b9fbff"/>
-            <path d="M50 20 68 42 50 78 32 42z" fill="#2d5bff"/>
-            <path d="M50 20 68 42H32z" fill="#7ea0ff"/>
-            <path d="M78 28 90 42 78 66 66 42z" fill="#ff2bd6"/>
-            <path d="M78 28 90 42H66z" fill="#ffc8f4"/>
+          <svg class="art card-art" viewBox="0 0 100 100" role="img" aria-label="Gemas verde, roja y morada">
+            <path d="M22 28 34 42 22 66 10 42z" fill="#39ff88"/>
+            <path d="M22 28 34 42H10z" fill="#c4ffdc"/>
+            <path d="M50 20 68 42 50 78 32 42z" fill="#ff2a4d"/>
+            <path d="M50 20 68 42H32z" fill="#ff9aab"/>
+            <path d="M78 28 90 42 78 66 66 42z" fill="#9b4dff"/>
+            <path d="M78 28 90 42H66z" fill="#d6bdff"/>
           </svg>
           <small>Recompensas</small>
           <h3>Gemas</h3>
-          <p>Recompensas del recorrido. Aumentan la puntuación.</p>
-          <ul><li>cian</li><li>Azul</li><li>Rojo</li><li>+ Puntos</li></ul>
+          <p>Se recogen por el camino y cada una suma puntos. Hay tres colores: verdes, rojas y moradas.</p>
+          <ul><li>Verde</li><li>Rojo</li><li>Morado</li><li>+ Puntos</li></ul>
         </article>
       </div>
     </section>
@@ -323,7 +323,7 @@
  
   <!-- ===================== 10. PIE DE PÁGINA ===================== -->
   <footer>
-    <p>Cyber Dash 3D · Proyecto final · Alpha 0.1</p>
+    <p>Cyber Dash 3D · Proyecto final · Versión 1.0</p>
   </footer>
  
   <script src="script.js"></script>

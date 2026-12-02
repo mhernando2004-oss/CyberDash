@@ -1,4 +1,4 @@
-/* Cyber Dash 3D · Alpha 0.1 · estética "obsidian": negro, wireframe, mono espaciado */
+/* Cyber Dash 3D · Versión 1.0 · estética "obsidian": negro, wireframe, mono espaciado */
  
 :root {
   --bg: #060607;
@@ -202,7 +202,7 @@ main, footer { position: relative; z-index: 2; }
 .rail a.active { color: var(--text); }
 .rail a.active i { background: var(--text); border-color: var(--text); box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); }
  
-/* Aviso alpha: píldora abajo a la derecha */
+/* Aviso de versión: píldora abajo a la derecha */
 .alpha-banner {
   position: fixed;
   right: 18px;
@@ -227,8 +227,8 @@ main, footer { position: relative; z-index: 2; }
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #ffd400;
-  box-shadow: 0 0 10px #ffd400;
+  background: #39ff88;              /* punto verde: web estable */
+  box-shadow: 0 0 10px #39ff88;
   animation: pulse 2s ease-in-out infinite;
 }
 @keyframes pulse { 50% { opacity: .35; } }
